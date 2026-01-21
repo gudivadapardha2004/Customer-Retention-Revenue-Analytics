@@ -1,0 +1,11 @@
+customer_id,customer_name,city,segment,signup_date
+C001,Rahul,Bangalore,Consumer,2023-01-10
+C002,Anita,Chennai,Corporate,2023-02-15
+C003,Suresh,Hyderabad,Consumer,2023-01-20
+C004,Meena,Bangalore,Home Office,2023-03-01
+C005,Karthik,Delhi,Corporate,2023-01-05
+C006,Priya,Chennai,Consumer,2023-02-25
+C007,Arjun,Bangalore,Consumer,2023-01-30
+C008,Neha,Delhi,Corporate,2023-03-10
+C009,Ramesh,Hyderabad,Home Office,2023-02-05
+C010,Divya,Bangalore,Consumer,2023-01-18

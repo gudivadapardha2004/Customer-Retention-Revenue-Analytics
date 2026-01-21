@@ -1,0 +1,14 @@
+order_id,order_date,customer_id,product_id,quantity,order_month,customer_name,city,segment,signup_date,revenue,customer_total_spend,value_segment,product_name,category,price,amount
+O1001,2023-01-15,C001,P001,1,2023-01,Rahul,Bangalore,Consumer,2023-01-10,91000,91000,High,Laptop,Electronics,55000,55000.0
+O1002,2023-01-20,C002,P002,2,2023-01,Anita,Chennai,Corporate,2023-02-15,115000,115000,High,Mobile,Electronics,30000,60000.0
+O1003,2023-02-10,C003,P003,3,2023-02,Suresh,Hyderabad,Consumer,2023-01-20,9000,9000,Low,Headphones,Accessories,3000,9000.0
+O1004,2023-02-18,C001,P002,1,2023-02,Rahul,Bangalore,Consumer,2023-01-10,91000,91000,High,Mobile,Electronics,30000,30000.0
+O1005,2023-03-05,C004,P005,1,2023-03,Meena,Bangalore,Home Office,2023-03-01,12000,12000,Medium,Monitor,Electronics,12000,12000.0
+O1006,2023-03-15,C005,P001,2,2023-03,Karthik,Delhi,Corporate,2023-01-05,110000,110000,High,Laptop,Electronics,55000,23576.923076923078
+O1007,2023-03-20,C006,P004,2,2023-03,Priya,Chennai,Consumer,2023-02-25,3000,3000,Low,Keyboard,Accessories,1500,3000.0
+O1008,2023-04-01,C001,P003,2,2023-04,Rahul,Bangalore,Consumer,2023-01-10,91000,91000,High,Headphones,Accessories,3000,6000.0
+O1009,2023-04-10,C007,P002,1,2023-04,Arjun,Bangalore,Consumer,2023-01-30,30000,30000,Medium,Mobile,Electronics,30000,30000.0
+O1010,2023-04-15,C008,P005,1,2023-04,Neha,Delhi,Corporate,2023-03-10,12000,12000,Medium,Monitor,Electronics,12000,12000.0
+O1011,2023-05-01,C002,P001,1,2023-05,Anita,Chennai,Corporate,2023-02-15,115000,115000,High,Laptop,Electronics,55000,55000.0
+O1012,2023-05-10,C009,P004,3,2023-05,Ramesh,Hyderabad,Home Office,2023-02-05,4500,4500,Low,Keyboard,Accessories,1500,4500.0
+O1013,2023-05-20,C010,P002,1,2023-05,Divya,Bangalore,Consumer,2023-01-18,30000,30000,Medium,Mobile,Electronics,30000,30000.0
